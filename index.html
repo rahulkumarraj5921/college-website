@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Magadh Institute of Technology, Patna</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="wrap topbar-flex">
+      <div class="contact-line">
+        <span>Phone: +91-612-2548920</span> | <span>Email: info@mitpatna.edu.in</span>
+      </div>
+      <div id="clock" class="clock"></div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="wrap header-flex">
+      <a href="#home" class="logo-area">
+        <div class="logo-box">MIT</div>
+        <div class="logo-text">
+          <h1>Magadh Institute of Technology</h1>
+          <p>AICTE Approved | Affiliated to Bihar Engineering University, Patna</p>
+        </div>
+      </a>
+
+      <button type="button" id="menuBtn" class="menu-btn" title="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="navbar" class="navbar">
+        <ul>
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#notices">Notices</a></li>
+          <li><a href="#faculty">Faculty</a></li>
+          <li><a href="#admission" class="apply-link">Admission</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="home" class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-left">
+          <span class="tag">Admissions Open 2026-27</span>
+          <h2>Practical Technical Education for a Strong Career</h2>
+          <p>
+            Established in 1998 in Patna, Magadh Institute of Technology offers B.Tech,
+            BCA, MCA, Diploma, and MBA programs with hands-on lab training and campus placement support.
+          </p>
+          <div class="hero-btns">
+            <a href="#courses" class="btn btn-gold">View Courses</a>
+            <a href="#admission" class="btn btn-border">Apply Now</a>
+          </div>
+        </div>
+
+        <aside class="hero-box">
+          <h3>Campus Highlights</h3>
+          <div class="mini-stats">
+            <div>
+              <strong>28+ Years</strong>
+              <span>Academic Legacy</span>
+            </div>
+            <div>
+              <strong>8 Courses</strong>
+              <span>UG, PG & Diploma</span>
+            </div>
+            <div>
+              <strong>92%</strong>
+              <span>Placement Record</span>
+            </div>
+            <div>
+              <strong>Modern Labs</strong>
+              <span>CSE, Civil, Mech, EE</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <div class="update-bar">
+      <div class="wrap update-flex">
+        <span class="update-tag">Latest</span>
+        <p id="tickerText">Loading updates...</p>
+      </div>
+    </div>
+
+    <section id="about" class="section">
+      <div class="wrap">
+        <h2 class="sec-title">About College</h2>
+        <p class="sec-sub">Quality technical education with focus on practical skills.</p>
+
+        <div class="three-col">
+          <article class="info-card">
+            <h3>Practical Learning</h3>
+            <p>Regular lab classes, mini-projects, and technical workshops help students learn real industry work along with theory.</p>
+          </article>
+          <article class="info-card">
+            <h3>Library & Computer Labs</h3>
+            <p>Central library with 35,000+ books and high-speed computer labs for coding, web design, and AutoCAD practice.</p>
+          </article>
+          <article class="info-card">
+            <h3>Training & Placement</h3>
+            <p>Dedicated placement cell organizes aptitude sessions, mock interviews, and campus drives every year.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="courses" class="section gray-bg">
+      <div class="wrap">
+        <h2 class="sec-title">Courses Offered</h2>
+        <p class="sec-sub">Search by course name or filter by department.</p>
+
+        <div class="filter-bar">
+          <input type="text" id="searchInput" placeholder="Search course (e.g. B.Tech, BCA, Civil, Diploma)...">
+          <div class="filter-right">
+            <select id="deptSelect">
+              <option value="all">All Departments</option>
+              <option value="Engineering">Engineering</option>
+              <option value="Computer Applications">Computer Applications</option>
+              <option value="Diploma">Diploma</option>
+              <option value="Management">Management</option>
+            </select>
+            <button type="button" id="resetBtn" class="btn btn-light">Reset</button>
+          </div>
+        </div>
+
+        <div class="count-row">
+          <span id="courseCount">Showing 0 courses</span>
+          <span class="saved-pill">Shortlisted: <strong id="savedCount">0</strong></span>
+        </div>
+
+        <div id="courseList" class="three-col"></div>
+      </div>
+    </section>
+
+    <section id="notices" class="section">
+      <div class="wrap">
+        <h2 class="sec-title">Notice Board</h2>
+        <p class="sec-sub">Latest announcements for exams, admissions, and events.</p>
+
+        <div class="tab-row">
+          <button type="button" class="tab-btn active" data-cat="all">All</button>
+          <button type="button" class="tab-btn" data-cat="Exam">Exam</button>
+          <button type="button" class="tab-btn" data-cat="Admission">Admission</button>
+          <button type="button" class="tab-btn" data-cat="Event">Event</button>
+          <button type="button" class="tab-btn" data-cat="General">General</button>
+        </div>
+
+        <div class="notice-grid">
+          <div id="noticeList" class="notice-list"></div>
+
+          <aside class="side-box">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="#admission">Admission Enquiry Form</a></li>
+              <li><a href="#courses">Course Fee Details</a></li>
+              <li><a href="#faculty">Faculty Directory</a></li>
+              <li><a href="#contact">Contact & Address</a></li>
+            </ul>
+            <div class="timings">
+              <h4>Office Hours</h4>
+              <p>Mon - Sat: 10:00 AM to 5:00 PM</p>
+              <p class="muted">Closed on Sundays & Holidays</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="faculty" class="section gray-bg">
+      <div class="wrap">
+        <h2 class="sec-title">Our Faculty</h2>
+        <p class="sec-sub">Experienced teachers across all departments.</p>
+        <div id="facultyList" class="three-col"></div>
+      </div>
+    </section>
+
+    <section id="admission" class="section">
+      <div class="wrap form-grid">
+        <div class="form-info">
+          <h2 class="sec-title">Admission Enquiry</h2>
+          <p class="sec-sub">Submit your details to get course brochure, fee structure, and counselling dates.</p>
+
+          <div class="live-boxes">
+            <div class="stat-box">
+              <span id="enquiryCount" class="big-num">14</span>
+              <span>Enquiries Today</span>
+            </div>
+            <div class="stat-box">
+              <span id="savedCount2" class="big-num">0</span>
+              <span>Shortlisted Courses</span>
+            </div>
+          </div>
+
+          <div id="lastEntry" class="last-entry" style="display: none;">
+            <h4>Last Submitted Enquiry</h4>
+            <p id="lastEntryText"></p>
+          </div>
+        </div>
+
+        <form id="enquiryForm" class="enquiry-form" novalidate>
+          <div class="field">
+            <label for="stuName">Full Name *</label>
+            <input type="text" id="stuName" placeholder="Enter your full name">
+            <small class="err" id="errName"></small>
+          </div>
+
+          <div class="two-field">
+            <div class="field">
+              <label for="stuEmail">Email *</label>
+              <input type="email" id="stuEmail" placeholder="name@gmail.com">
+              <small class="err" id="errEmail"></small>
+            </div>
+            <div class="field">
+              <label for="stuPhone">Mobile Number *</label>
+              <input type="tel" id="stuPhone" maxlength="10" placeholder="10-digit number">
+              <small class="err" id="errPhone"></small>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="stuCourse">Select Course *</label>
+            <select id="stuCourse">
+              <option value="">-- Choose Course --</option>
+            </select>
+            <small class="err" id="errCourse"></small>
+          </div>
+
+          <div class="field">
+            <label for="stuMsg">Message / Query *</label>
+            <textarea id="stuMsg" rows="3" placeholder="Ask about eligibility, fees, or hostel..."></textarea>
+            <small class="err" id="errMsg"></small>
+          </div>
+
+          <button type="submit" class="btn btn-gold full-btn">Submit Enquiry</button>
+          <p id="formSuccess" class="success-msg"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="contact" class="footer">
+    <div class="wrap footer-grid">
+      <div>
+        <h3>Magadh Institute of Technology</h3>
+        <p>Bailey Road, Patna, Bihar - 800014</p>
+        <p>Phone: +91-612-2548920</p>
+        <p>Email: info@mitpatna.edu.in</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#notices">Notices</a></li>
+          <li><a href="#admission">Admission</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Departments</h4>
+        <ul>
+          <li>Computer Science & Engineering</li>
+          <li>Civil & Mechanical Engineering</li>
+          <li>Electrical Engineering</li>
+          <li>BCA, MCA & Management</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy-bar">
+      <p>&copy; <span id="yearNow">2026</span> Magadh Institute of Technology, Patna. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Course details popup -->
+  <div id="courseModal" class="modal-bg" style="display: none;">
+    <div class="modal-box">
+      <button type="button" id="closeModal" class="close-btn">&times;</button>
+      <span id="mCode" class="code-tag"></span>
+      <h3 id="mTitle"></h3>
+      <p id="mDesc" class="m-desc"></p>
+      <div class="m-details">
+        <p><strong>Department:</strong> <span id="mDept"></span></p>
+        <p><strong>Duration:</strong> <span id="mDuration"></span></p>
+        <p><strong>Total Seats:</strong> <span id="mSeats"></span></p>
+        <p><strong>Annual Fee:</strong> <span id="mFee"></span></p>
+        <p><strong>Eligibility:</strong> <span id="mElig"></span></p>
+      </div>
+      <div class="m-actions">
+        <a href="#admission" id="mApplyBtn" class="btn btn-gold">Enquire Now</a>
+        <button type="button" id="mCancelBtn" class="btn btn-light">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <button type="button" id="topBtn" class="top-btn" title="Back to top">&#8593;</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

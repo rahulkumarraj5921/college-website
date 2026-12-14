@@ -1,0 +1,178 @@
+{
+  "college": {
+    "name": "Magadh Institute of Technology",
+    "shortName": "MIT Patna",
+    "established": 1998,
+    "location": "Bailey Road, Patna, Bihar - 800014",
+    "phone": "+91-612-2548920",
+    "email": "info@mitpatna.edu.in"
+  },
+  "courses": [
+    {
+      "id": "CSE101",
+      "title": "B.Tech in Computer Science & Engineering",
+      "department": "Engineering",
+      "duration": "4 Years",
+      "seats": 120,
+      "fee": "Rs. 45,000 / year",
+      "eligibility": "10+2 with PCM (Min 45%)",
+      "description": "Focuses on programming, data structures, web technologies, DBMS, and networking with regular lab classes."
+    },
+    {
+      "id": "CIV102",
+      "title": "B.Tech in Civil Engineering",
+      "department": "Engineering",
+      "duration": "4 Years",
+      "seats": 60,
+      "fee": "Rs. 42,000 / year",
+      "eligibility": "10+2 with PCM (Min 45%)",
+      "description": "Covers structural design, surveying, AutoCAD drafting, soil testing, and site management."
+    },
+    {
+      "id": "MEC103",
+      "title": "B.Tech in Mechanical Engineering",
+      "department": "Engineering",
+      "duration": "4 Years",
+      "seats": 60,
+      "fee": "Rs. 42,000 / year",
+      "eligibility": "10+2 with PCM (Min 45%)",
+      "description": "Includes thermodynamics, machine design, workshop practice, CNC basics, and manufacturing."
+    },
+    {
+      "id": "ELE104",
+      "title": "B.Tech in Electrical Engineering",
+      "department": "Engineering",
+      "duration": "4 Years",
+      "seats": 60,
+      "fee": "Rs. 42,000 / year",
+      "eligibility": "10+2 with PCM (Min 45%)",
+      "description": "Deals with power systems, electrical machines, circuit analysis, and control systems."
+    },
+    {
+      "id": "BCA201",
+      "title": "Bachelor of Computer Applications (BCA)",
+      "department": "Computer Applications",
+      "duration": "3 Years",
+      "seats": 90,
+      "fee": "Rs. 28,000 / year",
+      "eligibility": "10+2 with Maths or Computer Science",
+      "description": "Undergraduate IT course covering HTML/CSS/JS, Java, Python, SQL, and software project work."
+    },
+    {
+      "id": "MCA202",
+      "title": "Master of Computer Applications (MCA)",
+      "department": "Computer Applications",
+      "duration": "2 Years",
+      "seats": 60,
+      "fee": "Rs. 38,000 / year",
+      "eligibility": "Graduation with Maths at 10+2 or Degree level",
+      "description": "Postgraduate course in web development, cloud basics, software engineering, and major project."
+    },
+    {
+      "id": "DIP301",
+      "title": "Diploma in Web & Information Technology",
+      "department": "Diploma",
+      "duration": "3 Years",
+      "seats": 60,
+      "fee": "Rs. 18,000 / year",
+      "eligibility": "10th Pass with Science & Maths",
+      "description": "Skill-based diploma covering web design, JavaScript, office IT tools, and basic networking."
+    },
+    {
+      "id": "MBA401",
+      "title": "Master of Business Administration (MBA)",
+      "department": "Management",
+      "duration": "2 Years",
+      "seats": 60,
+      "fee": "Rs. 50,000 / year",
+      "eligibility": "Graduation in any stream (Min 50%)",
+      "description": "Offers Finance, HR, and Marketing specializations with case studies and summer internship."
+    }
+  ],
+  "notices": [
+    {
+      "id": 1,
+      "title": "Semester Exam Form Last Date Extended",
+      "category": "Exam",
+      "date": "2026-12-10",
+      "isNew": true,
+      "summary": "B.Tech and BCA students can submit online exam forms without late fine till 20 Dec 2026."
+    },
+    {
+      "id": 2,
+      "title": "Spring 2027 Admission Counselling Dates",
+      "category": "Admission",
+      "date": "2026-12-08",
+      "isNew": true,
+      "summary": "Document verification starts from 5 Jan 2027 at the Administrative Block."
+    },
+    {
+      "id": 3,
+      "title": "TechUtsav 2027 Registration Open",
+      "category": "Event",
+      "date": "2026-12-05",
+      "isNew": false,
+      "summary": "Students can register for Coding, Web Design, and AutoCAD competitions."
+    },
+    {
+      "id": 4,
+      "title": "Winter Vacation Notice",
+      "category": "General",
+      "date": "2026-12-02",
+      "isNew": false,
+      "summary": "College classes will remain closed from 25 Dec 2026 to 1 Jan 2027."
+    },
+    {
+      "id": 5,
+      "title": "Internal Practical & Viva Schedule",
+      "category": "Exam",
+      "date": "2026-11-28",
+      "isNew": false,
+      "summary": "Check department notice boards for lab batch timings and exam dates."
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Rajesh Kumar Prasad",
+      "designation": "Principal & Professor",
+      "department": "Computer Science",
+      "qualification": "Ph.D. (IIT Patna)",
+      "experience": "22 Years"
+    },
+    {
+      "name": "Prof. Sunita Kumari",
+      "designation": "Head of Department",
+      "department": "Civil Engineering",
+      "qualification": "M.Tech (NIT Patna)",
+      "experience": "14 Years"
+    },
+    {
+      "name": "Prof. Amit Kumar Verma",
+      "designation": "Associate Professor",
+      "department": "Computer Applications",
+      "qualification": "M.Tech, MCA",
+      "experience": "11 Years"
+    },
+    {
+      "name": "Dr. Manoj Kumar Singh",
+      "designation": "Associate Professor",
+      "department": "Mechanical Engineering",
+      "qualification": "Ph.D. (BIT Mesra)",
+      "experience": "15 Years"
+    },
+    {
+      "name": "Prof. Priya Rani",
+      "designation": "Assistant Professor",
+      "department": "Electrical Engineering",
+      "qualification": "M.Tech",
+      "experience": "8 Years"
+    },
+    {
+      "name": "Prof. Vivek Anand",
+      "designation": "Assistant Professor",
+      "department": "Management",
+      "qualification": "MBA, NET",
+      "experience": "9 Years"
+    }
+  ]
+}
