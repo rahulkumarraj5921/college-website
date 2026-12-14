@@ -1,0 +1,96 @@
+DISTRICT LEVEL SKILL COMPETITION - WEB TECHNOLOGIES
+PART A: WRITTEN - PROCEDURE & PLANNING (EXAM SHEET ANSWERS)
+======================================================================
+
+Q1. Write the step-by-step procedure to develop a responsive web application using HTML, CSS, and JavaScript.
+
+1. Folder Structure:
+
+   college-website/
+   |-- index.html
+   |-- data.json
+   |-- css/
+   |   |-- style.css
+   |-- js/
+       |-- script.js
+
+2. Role of Each File:
+
+   - index.html:
+     Defines the complete structure and semantic layout of the college website, including the header, navigation bar, hero banner, about section, courses section, notice board, faculty directory, admission enquiry form, and footer.
+
+   - css/style.css:
+     Controls the visual appearance of the website including color theme, typography, spacing, Flexbox and CSS Grid layouts, hover and modal UI effects, and responsive design using media queries for mobile, tablet, and desktop screens.
+
+   - js/script.js:
+     Adds interactivity and dynamic behavior to the website. It loads records from data.json, displays courses, notices, and faculty dynamically, handles real-time search and department filtering, updates the live clock and counters, opens the course details modal, and validates the admission enquiry form.
+
+   - data.json:
+     Stores structured college information (courses, notices, and faculty details) in JSON format so data can be easily updated without changing HTML or JavaScript code.
+
+3. Development Steps:
+
+   Step 1: Project Setup
+   Create the root folder (college-website) with subfolders css/ and js/. Create four files: index.html, data.json, css/style.css, and js/script.js.
+
+   Step 2: Build Semantic HTML5 Layout
+   Write the page structure in index.html using semantic tags such as &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;section&gt;, &lt;article&gt;, &lt;aside&gt;, and &lt;footer&gt;. Add the viewport meta tag for mobile scaling and link style.css and script.js.
+
+   Step 3: Style with CSS Flexbox and Grid
+   In css/style.css, set up CSS variables for colors, reset default margins/padding with box-sizing: border-box, use Flexbox for the top bar, navbar, and filter controls, and use CSS Grid for multi-column cards (about, courses, notices, faculty, and footer).
+
+   Step 4: Implement Responsive Design
+   Add CSS @media queries (for example, max-width: 960px for tablets and max-width: 720px for mobile phones) to stack grid columns cleanly and replace the desktop navbar with a clickable hamburger menu button.
+
+   Step 5: Prepare JSON Data
+   Write structured arrays for courses, notices, and faculty inside data.json with proper key-value pairs.
+
+   Step 6: Add JavaScript Functionality
+   In js/script.js, use fetch("data.json") to load data, generate HTML cards dynamically using DOM manipulation, implement live search and category filters, real-time clock and counters, modal popup, and form input validation.
+
+   Step 7: Testing and Verification
+   Run the website using VS Code Live Server (localhost), test search, filters, modal, form errors, and check responsiveness across desktop, tablet, and mobile screen sizes.
+
+======================================================================
+
+Q2. Explain:
+
+1. Semantic HTML5:
+   Semantic HTML5 refers to using meaningful HTML tags that clearly describe the purpose of the content inside them to both browsers and developers. Instead of using generic &lt;div&gt; tags everywhere, semantic tags such as &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;section&gt;, &lt;article&gt;, &lt;aside&gt;, and &lt;footer&gt; are used. They improve code readability, search engine optimization (SEO), and accessibility for assistive tools like screen readers.
+
+2. CSS Flexbox / Grid:
+   - CSS Flexbox (Flexible Box Layout) is a one-dimensional layout model designed to align and distribute space among items in a single row or a single column. It is ideal for navigation bars, top bars, filter bars, and button groups.
+   - CSS Grid is a two-dimensional layout system that allows arranging elements in both rows and columns at the same time. It is ideal for complete page layouts, multi-column course cards, faculty grids, and footer columns.
+
+3. JavaScript DOM Manipulation:
+   The Document Object Model (DOM) represents the HTML document as a tree of objects/nodes. JavaScript DOM manipulation allows developers to access, create, modify, or remove HTML elements and CSS classes dynamically at runtime without reloading the page. Common DOM methods include getElementById(), querySelector(), createElement(), innerHTML, textContent, appendChild(), classList.toggle(), and addEventListener().
+
+======================================================================
+
+Q3. Describe procedure to:
+
+1. Load data from JSON:
+   - Create an async function (for example, loadData()) and wrap the code in a try...catch block for error handling.
+   - Call await fetch("data.json") to request the JSON file asynchronously.
+   - Check if the response succeeded using res.ok.
+   - Parse the response into JavaScript objects/arrays using await res.json().
+   - Pass the parsed data to a setup function to initialize the page content.
+
+2. Display dynamically:
+   - Select the target HTML container using document.getElementById() (for example, #courseList or #noticeList).
+   - Clear any existing content using container.innerHTML = "".
+   - Loop through the JSON array using a for loop or forEach().
+   - For each item, create a semantic element using document.createElement("article"), fill it with the item's properties (title, department, fee, duration, etc.), and insert it into the container using appendChild().
+   - Whenever the user types in the search box or changes the filter dropdown, filter the array using Array.filter() and call the render function again to update the display in real time.
+
+3. Validate form inputs:
+   - Attach a "submit" event listener to the &lt;form&gt; element and call e.preventDefault() to prevent the page from reloading.
+   - Read each input field's value and remove extra spaces using .trim().
+   - Check validation rules:
+     * Full Name: minimum 3 characters.
+     * Email: must match standard email regex (/^[^\s@]+@[^\s@]+\.[^\s@]+$/).
+     * Mobile Number: must match a 10-digit Indian mobile number regex (/^[6-9]\d{9}$/).
+     * Course: a valid course option must be selected.
+     * Message: minimum 10 characters.
+   - If any input fails validation, display a clear error message below that field and highlight the input border in red.
+   - If all inputs are valid, update the live enquiry counter, show a confirmation message, and reset the form using form.reset().
